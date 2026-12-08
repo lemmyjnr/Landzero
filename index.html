@@ -636,6 +636,20 @@
   ::selection{background:var(--lz-orange-btn); color:var(--lz-on-orange);}
   .prop-price-badge{color:#A94E00;}
 
+  /* ===== PHONE FIXES: header, logos, popup close ===== */
+  header{background:#fff; -webkit-backdrop-filter:none; backdrop-filter:none;}
+  .np-close{width:36px; height:36px; background:#fff; border:1px solid rgba(11,23,64,0.18); box-shadow:0 3px 12px rgba(0,0,0,0.28);}
+  .np-close:hover{background:#F4F5F8;}
+  @media(max-width:900px){
+    header{padding:7px 0;}
+    nav{gap:10px;}
+    .logo img{height:24px;}
+    .nav-cta{padding:9px 16px; font-size:12.5px;}
+  }
+  @media(max-width:380px){ .logo img{height:22px;} .nav-cta{padding:8px 13px; font-size:12px;} }
+  @media(max-width:780px){ .footer-logo img{height:38px; margin-bottom:12px;} }
+  @media(max-width:760px){ .np-visual h3{padding-right:46px;} .np-visual .eyebrow{max-width:calc(100% - 50px);} }
+
   /* ===== FOOTER CREDIT ===== */
   .footer-credit{text-align:center; padding-top:18px; font-size:13px; color:rgba(255,255,255,0.8);}
   .footer-credit a{color:var(--zp-gold); font-weight:600; text-decoration:none; display:inline-block; padding:6px 2px; border-bottom:1px solid transparent; transition:border-color .25s var(--ease), color .25s var(--ease);}
